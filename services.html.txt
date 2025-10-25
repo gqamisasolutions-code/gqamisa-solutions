@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - GQAMISA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Our Services</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section>
+    <div class="service-card">
+      <h2>Residential Cleaning</h2>
+      <p>Bathroom deep clean, kitchen sanitization, dusting, vacuuming, mopping, polishing</p>
+    </div>
+    <div class="service-card">
+      <h2>Office Cleaning</h2>
+      <p>Workstation sanitization, conference room upkeep, restroom deep cleaning</p>
+    </div>
+    <div class="service-card">
+      <h2>Church Cleaning</h2>
+      <p>Sanctuary cleaning, carpet care, post-event cleanup</p>
+    </div>
+    <div class="service-card">
+      <h2>School Cleaning</h2>
+      <p>Classroom maintenance, desk sanitization, holiday deep cleans</p>
+    </div>
+  </section>
+</body>
+</html>
